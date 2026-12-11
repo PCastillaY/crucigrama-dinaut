@@ -94,6 +94,10 @@ Si no hay dirección o mapa, se muestran como pendientes. El enlace de Maps solo
 
 ## Uso y límites
 
+- La interfaz detecta Android, iOS e iPadOS y conserva la adaptación por tamaño de pantalla. Incluye márgenes seguros para notch, controles táctiles y altura del diálogo ajustada al teclado.
+- Tras resolver el juego, **Descargar invitación** genera una tarjeta PNG con los datos actuales, incluyendo dirección y URL de Maps cuando se configuren en `content/event.json`. La imagen se crea en el dispositivo.
+- El navegador controla la carpeta de destino. Cuando admite compartir archivos, se ofrece **Guardar o compartir imagen** (en iOS permite guardar en Fotos o Archivos). El enlace de Maps dentro del PNG es texto, no un enlace interactivo.
+
 - El mensaje **no se rellena automáticamente**.
 - Se admiten mayúsculas, minúsculas y letras sin tilde. Ñ se trata como N.
 - Las flechas mueven el foco, Espacio/Enter alterna dirección en cruces y Retroceso permite volver. También se puede pegar una palabra.

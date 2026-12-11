@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import type { Invitation } from "@/lib/types";
+import { InvitationDownload } from "./invitation-download";
 export function InvitationDialog({invitation,open,onClose}:{invitation:Invitation|null;open:boolean;onClose:()=>void}) {
   const dialog=useRef<HTMLDialogElement>(null);
   const [opening,setOpening]=useState(true);
@@ -26,6 +27,7 @@ export function InvitationDialog({invitation,open,onClose}:{invitation:Invitatio
     {invitation && !opening && <div className="invitation-content invitation-revealed"><button className="close-dialog" onClick={close} aria-label="Cerrar invitación">×</button><div className="invitation-emblem" aria-hidden="true">✧</div><span className="eyebrow">EXPEDIENTE DESCIFRADO</span><h2>Estás<br/><em>invitado.</em></h2><h3>{invitation.title}</h3><p>{invitation.note}</p>
     <dl><div><dt>CUÁNDO</dt><dd className="event-date">{date}</dd></div><div><dt>HORA</dt><dd>{invitation.time || "Por confirmar"}{invitation.time && <small> · Hora de Perú</small>}</dd></div><div><dt>DÓNDE</dt><dd>{invitation.address || "Dirección por confirmar"}</dd></div></dl>
     {invitation.mapsUrl ? <a className="primary-button" href={invitation.mapsUrl} target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps <span aria-hidden="true">↗</span></a>:<div className="map-pending">La ubicación se anunciará próximamente.</div>}
+    <InvitationDownload invitation={invitation} date={date}/>
     <p className="invitation-footer">Esta invitación llegó a ti. Conserva el misterio.</p></div>}
   </dialog>;
 }
