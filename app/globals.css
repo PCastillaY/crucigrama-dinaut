@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+.opening-sequence{position:relative;min-height:330px;padding:60px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:radial-gradient(circle,#71835a24,transparent 70%)}
+.opening-seal{font:62px Georgia,serif;color:var(--gold);animation:seal-pulse 1.2s ease-in-out infinite}
+.opening-sequence h2{font-size:28px;margin-top:14px;color:var(--paper)}
+.opening-track{width:160px;height:2px;background:#d5b67a22;overflow:hidden}
+.opening-track span{display:block;height:100%;background:var(--gold);transform-origin:left;animation:open-progress 1.8s linear both}
+.invitation-revealed{animation:invitation-appear .45s ease-out both}
+@keyframes seal-pulse{0%,100%{opacity:.5;transform:scale(.94)}50%{opacity:1;transform:scale(1.04)}}
+@keyframes open-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes invitation-appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
 .board-panel,.clues-panel,.decode-area{min-width:0}.mobile-hint{display:none}
 @media(max-width:850px){.investigation{grid-template-columns:minmax(0,1fr)!important}}
 @media(max-width:580px){.mobile-hint{display:block;margin:12px 0 0;font-size:10px;color:#62715f}}

@@ -99,13 +99,13 @@ export function CrosswordGame({puzzle}:{puzzle:PublicPuzzle}) {
   }
 
   return <div className="experience">
-    <header className="topbar"><a className="brand" href="/" aria-label="DINAUT, inicio"><span className="brand-mark">D</span>DINAUT<span className="brand-divider"/><span className="brand-sub">CÍRCULO INTERNO</span></a><span className="restricted"><i/> ACCESO POR INVITACIÓN</span></header>
+    <header className="topbar"><a className="brand" href="/" aria-label="DINAUT, inicio"><span className="brand-mark">D</span>DINAUT<span className="brand-divider"/><span className="brand-sub">CÍRCULO INTERNO</span></a><span className="restricted"><i/> CIRCULACIÓN RESTRINGIDA</span></header>
     <main className="page-shell">
       <section className="intro">
-        <div><div className="eyebrow"><span/> EXPEDIENTE N.º 017 / DICIEMBRE 2026</div><h1>Algunas invitaciones<br/>se <em>descifran.</em></h1><p>Si conoces a quienes te rodean, ya tienes parte de la respuesta.<br className="desktop-break"/> Sigue las pistas. Descubre lo que hemos preparado.</p></div>
+        <div><div className="eyebrow"><span/> EXPEDIENTE RESERVADO</div><h1>Algunas invitaciones<br/>se <em>descifran.</em></h1><p>Si conoces a quienes te rodean, ya tienes parte de la respuesta.<br className="desktop-break"/> Sigue las pistas. Descubre lo que hemos preparado.</p></div>
         <div className="seal" aria-hidden="true"><span>DINAUT</span><div className="seal-key">✧</div><span>SOLO PARA TI</span></div>
       </section>
-      <ol className="steps" aria-label="Cómo jugar"><li><b>01</b><span>Resuelve el crucigrama</span></li><li><b>02</b><span>Descifra el mensaje</span></li><li><b>03</b><span>Descubre la invitación</span></li></ol>
+      <ol className="steps" aria-label="Cómo jugar"><li><b>01</b><span>Resuelve el crucigrama</span></li><li><b>02</b><span>Descifra el mensaje</span></li><li><b>03</b><span>Abre el expediente</span></li></ol>
       <div className="investigation">
         <section className="board-panel" aria-labelledby="board-title">
           <div className="panel-heading"><div><span className="eyebrow">01 / EL CRUCIGRAMA</span><h2 id="board-title">Todo está conectado.</h2></div><span className="paper-tag">{puzzle.words.length} PISTAS</span></div>
@@ -139,7 +139,7 @@ export function CrosswordGame({puzzle}:{puzzle:PublicPuzzle}) {
       </section>
       <div className="feedback" role="status" aria-live="polite">{status}{invitation && !open && <button onClick={()=>setOpen(true)}>Ver invitación</button>}</div>
       <div className="bottom-tools"><span>Tu progreso se guarda en este dispositivo.</span><button onClick={reset} disabled={busy}>Reiniciar expediente</button></div>
-    </main><footer><span>DINAUT</span><p>Los mejores momentos empiezan con un poco de misterio.</p><small>EXP. 017</small></footer>
+    </main><footer><span>DINAUT</span><p>Los mejores momentos empiezan con un poco de misterio.</p><small>RESERVADO</small></footer>
     <InvitationDialog invitation={invitation} open={open} onClose={()=>setOpen(false)}/>
   </div>;
 }
