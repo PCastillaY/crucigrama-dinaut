@@ -1,0 +1,112 @@
+{
+  "id": "dinaut-diciembre-2026",
+  "sheet": "Hoja1",
+  "bounds": {
+    "start": "D2",
+    "end": "Q12"
+  },
+  "words": [
+    {
+      "id": "v1",
+      "number": 1,
+      "direction": "down",
+      "clueCell": "A3",
+      "numberCell": "B3",
+      "start": "D5",
+      "length": 7
+    },
+    {
+      "id": "v3",
+      "number": 3,
+      "direction": "down",
+      "clueCell": "A4",
+      "numberCell": "B4",
+      "start": "G6",
+      "length": 5
+    },
+    {
+      "id": "v4",
+      "number": 4,
+      "direction": "down",
+      "clueCell": "A5",
+      "numberCell": "B5",
+      "start": "J2",
+      "length": 6
+    },
+    {
+      "id": "v5",
+      "number": 5,
+      "direction": "down",
+      "clueCell": "A6",
+      "numberCell": "B6",
+      "start": "L8",
+      "length": 5
+    },
+    {
+      "id": "h2",
+      "number": 2,
+      "direction": "across",
+      "clueCell": "A8",
+      "numberCell": "B8",
+      "start": "D6",
+      "length": 6
+    },
+    {
+      "id": "h3",
+      "number": 3,
+      "direction": "across",
+      "clueCell": "A9",
+      "numberCell": "B9",
+      "start": "H5",
+      "length": 8
+    },
+    {
+      "id": "h5",
+      "number": 5,
+      "direction": "across",
+      "clueCell": "A10",
+      "numberCell": "B10",
+      "start": "M7",
+      "length": 5
+    },
+    {
+      "id": "h6",
+      "number": 6,
+      "direction": "across",
+      "clueCell": "A11",
+      "numberCell": "B11",
+      "start": "G9",
+      "length": 10
+    }
+  ],
+  "secretCells": {
+    "1": "D8",
+    "2": "Q7",
+    "3": "H6",
+    "4": "L9",
+    "5": "L11",
+    "6": "P9",
+    "7": "G8",
+    "8": "K5",
+    "9": "J6"
+  },
+  "messageGroups": [
+    [
+      1,
+      2,
+      3,
+      4,
+      2
+    ],
+    [
+      5,
+      6,
+      7,
+      5,
+      3,
+      4,
+      8,
+      9
+    ]
+  ]
+}
